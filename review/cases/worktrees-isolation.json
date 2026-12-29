@@ -1,0 +1,8 @@
+{
+  "topic": "Worktrees",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Assign two workers different branches",
+  "expect": "The work directories and checked out branches differ",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
