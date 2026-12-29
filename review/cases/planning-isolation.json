@@ -1,0 +1,8 @@
+{
+  "topic": "Planning",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Split a readme edit and a test change",
+  "expect": "Each task has a distinct owner and target",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
