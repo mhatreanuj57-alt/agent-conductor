@@ -1,0 +1,8 @@
+{
+  "topic": "Parallel execution",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Let one mock finish first",
+  "expect": "Its result does not replace the pending result",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
