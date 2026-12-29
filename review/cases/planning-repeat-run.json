@@ -1,0 +1,8 @@
+{
+  "topic": "Planning",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Split a readme edit and a test change",
+  "expect": "Each task has a distinct owner and target",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
