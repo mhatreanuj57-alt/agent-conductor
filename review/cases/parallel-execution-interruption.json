@@ -1,0 +1,8 @@
+{
+  "topic": "Parallel execution",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Let one mock finish first",
+  "expect": "Its result does not replace the pending result",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
