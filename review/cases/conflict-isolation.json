@@ -1,0 +1,8 @@
+{
+  "topic": "Conflict",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Have both fixtures edit the same line",
+  "expect": "Conflicting edits require resolution before integration",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
