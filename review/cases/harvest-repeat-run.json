@@ -1,0 +1,8 @@
+{
+  "topic": "Harvest",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Place an expected output beside a worker checkout",
+  "expect": "The artifact is associated with its originating task",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
