@@ -1,0 +1,8 @@
+{
+  "topic": "Planning",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Split a readme edit and a test change",
+  "expect": "Each task has a distinct owner and target",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
