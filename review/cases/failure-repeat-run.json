@@ -1,0 +1,8 @@
+{
+  "topic": "Failure",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Return a nonzero exit from one mock",
+  "expect": "A failed task is distinguishable from completed work",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
