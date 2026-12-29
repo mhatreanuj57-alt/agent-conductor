@@ -1,0 +1,8 @@
+{
+  "topic": "Conflict",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Have both fixtures edit the same line",
+  "expect": "Conflicting edits require resolution before integration",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
