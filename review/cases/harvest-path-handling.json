@@ -1,0 +1,8 @@
+{
+  "topic": "Harvest",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Place an expected output beside a worker checkout",
+  "expect": "The artifact is associated with its originating task",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
