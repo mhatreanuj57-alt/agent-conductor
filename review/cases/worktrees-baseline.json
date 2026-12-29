@@ -1,0 +1,8 @@
+{
+  "topic": "Worktrees",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Assign two workers different branches",
+  "expect": "The work directories and checked out branches differ",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
