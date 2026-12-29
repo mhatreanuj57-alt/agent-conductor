@@ -1,0 +1,8 @@
+{
+  "topic": "Parallel execution",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Let one mock finish first",
+  "expect": "Its result does not replace the pending result",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
