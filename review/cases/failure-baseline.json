@@ -1,0 +1,8 @@
+{
+  "topic": "Failure",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Return a nonzero exit from one mock",
+  "expect": "A failed task is distinguishable from completed work",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
