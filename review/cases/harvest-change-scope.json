@@ -1,0 +1,8 @@
+{
+  "topic": "Harvest",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Place an expected output beside a worker checkout",
+  "expect": "The artifact is associated with its originating task",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
