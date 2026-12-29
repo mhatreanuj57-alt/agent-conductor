@@ -1,0 +1,8 @@
+{
+  "topic": "Merge",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Combine edits to two independent files locally",
+  "expect": "Both changes appear in the final diff",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
