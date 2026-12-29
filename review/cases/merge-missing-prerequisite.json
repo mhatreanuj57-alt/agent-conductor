@@ -1,0 +1,8 @@
+{
+  "topic": "Merge",
+  "setup": "Disposable local Git project with two mock workers and no remote",
+  "exercise": "Combine edits to two independent files locally",
+  "expect": "Both changes appear in the final diff",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
