@@ -11,3 +11,9 @@ Both intended edits should appear once. Inspect any additional filenames before 
 Have both stubs replace the same original line with different markers in an isolated test repository.
 
 Check the conflict is visible in the result and no silent winner is presented as two successful edits.
+
+## Review a no-change worker
+
+Run a stub that exits successfully without touching the tree.
+
+Compare the report to the actual diff. A successful exit alone supplies no patch.
