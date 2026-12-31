@@ -11,3 +11,9 @@ Use this revision to distinguish generated edits from preexisting files after th
 Give two stub workers different output filenames and distinct content markers.
 
 Review the plan for overlapping paths before running either worker. Each result should be attributable to one task.
+
+## Compare worktree roots
+
+During a local rehearsal inspect `git worktree list --porcelain`.
+
+Each active worker should have a distinct directory. Compare paths with the assigned branches.
