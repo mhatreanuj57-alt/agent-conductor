@@ -17,3 +17,9 @@ Review the plan for overlapping paths before running either worker. Each result 
 During a local rehearsal inspect `git worktree list --porcelain`.
 
 Each active worker should have a distinct directory. Compare paths with the assigned branches.
+
+## Check untracked output capture
+
+Have one stub worker create an expected report without staging it.
+
+After collection compare the report contents against the worker marker and check for unrelated temporary files.
