@@ -5,3 +5,9 @@
 Use a temporary repository with one committed text file and no remote. Record the starting commit and working tree status.
 
 Use this revision to distinguish generated edits from preexisting files after the run.
+
+## Separate task ownership
+
+Give two stub workers different output filenames and distinct content markers.
+
+Review the plan for overlapping paths before running either worker. Each result should be attributable to one task.
