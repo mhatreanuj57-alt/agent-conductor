@@ -17,3 +17,9 @@ Check the conflict is visible in the result and no silent winner is presented as
 Run a stub that exits successfully without touching the tree.
 
 Compare the report to the actual diff. A successful exit alone supplies no patch.
+
+## Inspect failed task residue
+
+Have a disposable worker write a partial result and then return a failure code.
+
+Check whether the partial file entered the final tree. Record its disposition against that task.
