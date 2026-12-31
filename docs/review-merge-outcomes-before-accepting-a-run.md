@@ -23,3 +23,9 @@ Compare the report to the actual diff. A successful exit alone supplies no patch
 Have a disposable worker write a partial result and then return a failure code.
 
 Check whether the partial file entered the final tree. Record its disposition against that task.
+
+## Reconcile the final report
+
+Map each reported change to a path in `git diff --name-status START..HEAD` after replacing START with the baseline SHA.
+
+Check unexplained files and missing outputs before copying any result into a real project.
