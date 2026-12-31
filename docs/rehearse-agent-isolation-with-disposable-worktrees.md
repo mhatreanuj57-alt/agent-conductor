@@ -23,3 +23,9 @@ Each active worker should have a distinct directory. Compare paths with the assi
 Have one stub worker create an expected report without staging it.
 
 After collection compare the report contents against the worker marker and check for unrelated temporary files.
+
+## Exercise a timeout
+
+Use a sleeping stub with a short local timeout and an independent worker that exits promptly.
+
+Check the report distinguishes timeout from success and records whether the other output survived.
