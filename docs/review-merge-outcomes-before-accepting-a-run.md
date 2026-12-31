@@ -5,3 +5,9 @@
 In a throwaway repository let two stub workers update different files. Compare the final tree against the starting commit.
 
 Both intended edits should appear once. Inspect any additional filenames before trusting the merge.
+
+## Rehearse an overlapping edit
+
+Have both stubs replace the same original line with different markers in an isolated test repository.
+
+Check the conflict is visible in the result and no silent winner is presented as two successful edits.
